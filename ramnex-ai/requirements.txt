@@ -1,0 +1,9 @@
+
+streamlit
+pandas
+numpy
+plotly
+openpyxl
+bcrypt
+sqlalchemy
+streamlit-option-menu
